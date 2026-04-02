@@ -25,9 +25,44 @@
   <main class="section">
     <div class="container">
       <h1>Contact</h1>
-      <div class="card">
-        <p>Email: support@webcourse.local</p>
-        <p>Alamat: Jakarta, Indonesia</p>
+      <p class="muted">Kirim pertanyaan, saran, atau kendala belajarmu melalui form berikut.</p>
+      <div class="contact-layout">
+        <form class="card form-grid" action="#" method="post">
+          <div class="input-field">
+            <label for="name">Nama</label>
+            <input class="input-control" type="text" id="name" name="name" placeholder="Nama lengkap">
+          </div>
+          <div class="input-field">
+            <label for="email">Email</label>
+            <input class="input-control" type="email" id="email" name="email" placeholder="email@contoh.com">
+          </div>
+          <div class="input-field">
+            <label for="topic">Topik</label>
+            <select class="input-control" id="topic" name="topic">
+              <option>General Inquiry</option>
+              <option>Course Question</option>
+              <option>Technical Issue</option>
+            </select>
+          </div>
+          <div class="input-field">
+            <label for="message">Pesan</label>
+            <textarea class="input-control" id="message" name="message" placeholder="Tulis pesanmu di sini"></textarea>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Kirim Pesan</button>
+        </form>
+
+        <div class="grid">
+          <article class="card">
+            <h3>Support Center</h3>
+            <p>Email: support@webcourse.local</p>
+            <p>Alamat: Jakarta, Indonesia</p>
+          </article>
+          <article class="card">
+            <h3>Jam Operasional</h3>
+            <p>Senin - Jumat: 09.00 - 18.00</p>
+            <p>Sabtu: 09.00 - 14.00</p>
+          </article>
+        </div>
       </div>
     </div>
   </main>
